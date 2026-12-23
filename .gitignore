@@ -1,0 +1,20 @@
+# dependencies and builds
+node_modules/
+.next/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.tsbuildinfo
+next-env.d.ts
+
+# env and deploy links
+.env*
+.vercel/
+
+# test output
+test-results/
+playwright-report/
+web/screenshots/_video/
+
+.DS_Store

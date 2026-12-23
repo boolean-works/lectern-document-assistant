@@ -1,0 +1,197 @@
+{
+ "recordedAt": "2026-12-23T16:14:12.252Z",
+ "api": "https://lectern-document-assistant-api.vercel.app",
+ "exchanges": [
+  {
+   "question": "How much is the holding deposit?",
+   "response": {
+    "mode": "quoted",
+    "answer": "“Once your offer is accepted, we ask for a holding deposit equal to one week's rent.” [1]\n\n“The holding deposit is deducted from your first month's rent when you sign the tenancy agreement.” [2]",
+    "citations": [
+     {
+      "n": 1,
+      "passage_id": "brassbridge-tenant-handbook:p1:1",
+      "doc_id": "brassbridge-tenant-handbook",
+      "doc_name": "Brassbridge Lettings — Tenant Handbook",
+      "page": 1,
+      "section": "Applying for a property",
+      "quote": "Once your offer is accepted, we ask for a holding deposit equal to one week's rent."
+     },
+     {
+      "n": 2,
+      "passage_id": "brassbridge-tenant-handbook:p1:1",
+      "doc_id": "brassbridge-tenant-handbook",
+      "doc_name": "Brassbridge Lettings — Tenant Handbook",
+      "page": 1,
+      "section": "Applying for a property",
+      "quote": "The holding deposit is deducted from your first month's rent when you sign the tenancy agreement."
+     }
+    ],
+    "retrieval": [
+     {
+      "passage_id": "brassbridge-tenant-handbook:p1:1",
+      "doc_id": "brassbridge-tenant-handbook",
+      "page": 1,
+      "score": 8.358
+     },
+     {
+      "passage_id": "brassbridge-tenant-handbook:p1:3",
+      "doc_id": "brassbridge-tenant-handbook",
+      "page": 1,
+      "score": 4.512
+     },
+     {
+      "passage_id": "brassbridge-tenant-handbook:p3:11",
+      "doc_id": "brassbridge-tenant-handbook",
+      "page": 3,
+      "score": 3.555
+     },
+     {
+      "passage_id": "northbridge-patient-guide:p2:5",
+      "doc_id": "northbridge-patient-guide",
+      "page": 2,
+      "score": 1.792
+     }
+    ],
+    "notice": null
+   }
+  },
+  {
+   "question": "What happens in a dental emergency out of hours?",
+   "response": {
+    "mode": "quoted",
+    "answer": "“Outside opening hours, call NHS 111 for advice.” [1]",
+    "citations": [
+     {
+      "n": 1,
+      "passage_id": "northbridge-patient-guide:p2:6",
+      "doc_id": "northbridge-patient-guide",
+      "doc_name": "Northbridge Dental — Patient Guide",
+      "page": 2,
+      "section": "Dental emergencies",
+      "quote": "Outside opening hours, call NHS 111 for advice."
+     }
+    ],
+    "retrieval": [
+     {
+      "passage_id": "northbridge-patient-guide:p2:6",
+      "doc_id": "northbridge-patient-guide",
+      "page": 2,
+      "score": 7.344
+     },
+     {
+      "passage_id": "brassbridge-tenant-handbook:p2:6",
+      "doc_id": "brassbridge-tenant-handbook",
+      "page": 2,
+      "score": 4.691
+     },
+     {
+      "passage_id": "northbridge-patient-guide:p2:5",
+      "doc_id": "northbridge-patient-guide",
+      "page": 2,
+      "score": 4.638
+     },
+     {
+      "passage_id": "northbridge-patient-guide:p1:1",
+      "doc_id": "northbridge-patient-guide",
+      "page": 1,
+      "score": 2.559
+     },
+     {
+      "passage_id": "northbridge-patient-guide:p1:0",
+      "doc_id": "northbridge-patient-guide",
+      "page": 1,
+      "score": 2.556
+     },
+     {
+      "passage_id": "northbridge-patient-guide:p1:2",
+      "doc_id": "northbridge-patient-guide",
+      "page": 1,
+      "score": 2.114
+     }
+    ],
+    "notice": null
+   }
+  },
+  {
+   "question": "How fast will you tell us about a data breach?",
+   "response": {
+    "mode": "quoted",
+    "answer": "“Formwire notifies the customer without undue delay, and in any case within 48 hours, after becoming aware of a personal data breach affecting the customer's data.” [1]",
+    "citations": [
+     {
+      "n": 1,
+      "passage_id": "formwire-data-processing:p2:7",
+      "doc_id": "formwire-data-processing",
+      "doc_name": "Formwire — Data Processing Addendum",
+      "page": 2,
+      "section": "Personal data breaches",
+      "quote": "Formwire notifies the customer without undue delay, and in any case within 48 hours, after becoming aware of a personal data breach affecting the customer's data."
+     }
+    ],
+    "retrieval": [
+     {
+      "passage_id": "formwire-data-processing:p2:7",
+      "doc_id": "formwire-data-processing",
+      "page": 2,
+      "score": 7.822
+     },
+     {
+      "passage_id": "formwire-data-processing:p1:2",
+      "doc_id": "formwire-data-processing",
+      "page": 1,
+      "score": 2.406
+     },
+     {
+      "passage_id": "formwire-data-processing:p2:9",
+      "doc_id": "formwire-data-processing",
+      "page": 2,
+      "score": 2.108
+     },
+     {
+      "passage_id": "formwire-data-processing:p1:0",
+      "doc_id": "formwire-data-processing",
+      "page": 1,
+      "score": 2.05
+     },
+     {
+      "passage_id": "formwire-data-processing:p2:8",
+      "doc_id": "formwire-data-processing",
+      "page": 2,
+      "score": 2.023
+     },
+     {
+      "passage_id": "formwire-data-processing:p1:1",
+      "doc_id": "formwire-data-processing",
+      "page": 1,
+      "score": 1.968
+     }
+    ],
+    "notice": null
+   }
+  },
+  {
+   "question": "Do you offer laser eye surgery?",
+   "response": {
+    "mode": "not_found",
+    "answer": "These documents don't cover that. Try rephrasing, or add the document that would answer it.",
+    "citations": [],
+    "retrieval": [
+     {
+      "passage_id": "brassbridge-tenant-handbook:p1:1",
+      "doc_id": "brassbridge-tenant-handbook",
+      "page": 1,
+      "score": 2.4
+     },
+     {
+      "passage_id": "northbridge-patient-guide:p2:6",
+      "doc_id": "northbridge-patient-guide",
+      "page": 2,
+      "score": 2.375
+     }
+    ],
+    "notice": null
+   }
+  }
+ ]
+}

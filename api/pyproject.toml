@@ -1,0 +1,26 @@
+[project]
+name = "lectern-api"
+version = "0.1.0"
+description = "Lectern: answers questions from your documents, citing the page each answer came from."
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi>=0.120",
+  "pypdf>=6.0",
+  "pydantic>=2.11",
+  "python-multipart>=0.0.20",
+  "anthropic>=1.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.4", "ruff>=0.13", "httpx>=0.28"]
+
+[tool.ruff]
+line-length = 130
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

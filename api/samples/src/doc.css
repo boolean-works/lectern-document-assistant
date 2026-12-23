@@ -1,0 +1,9 @@
+@page { size: A4; margin: 22mm 20mm 24mm; }
+body { font-family: Georgia, "Times New Roman", serif; font-size: 11pt; line-height: 1.5; color: #1b1b1b; }
+.cover { border-bottom: 1px solid #999; padding-bottom: 14pt; margin-bottom: 18pt; }
+.kicker { font: 600 9pt Helvetica, Arial, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #555; margin: 0; }
+h1 { font-size: 26pt; margin: 6pt 0; }
+.lede { font-size: 13pt; margin: 0 0 10pt; }
+.sample { font: 9pt Helvetica, Arial, sans-serif; color: #444; background: #f1f1f1; padding: 6pt 8pt; margin: 0; }
+h2 { font: 700 13pt Helvetica, Arial, sans-serif; margin: 16pt 0 4pt; break-after: avoid; }
+p { margin: 0 0 8pt; orphans: 3; widows: 3; }

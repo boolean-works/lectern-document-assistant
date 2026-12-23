@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Lectern cover</title>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,600&display=block" rel="stylesheet" />
+<style>
+  :root { --paper:#f8f5ee; --deep:#efe9dc; --ink:#1f1a17; --soft:#5b524b; --ox:#8a2432; --oxsoft:#f4e4e6; --rule:#ddd4c4; }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 100%; height: 100%; }
+  body { background: var(--paper); color: var(--ink); font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; overflow: hidden; position: relative; }
+  .serif { font-family: "Literata", Georgia, serif; }
+  .browser { position: absolute; background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 30px 70px rgba(31,26,23,.18), 0 2px 6px rgba(31,26,23,.08); outline: 1px solid var(--rule); }
+  .browser .bar { height: 34px; background: var(--deep); display: flex; align-items: center; gap: 7px; padding: 0 14px; border-bottom: 1px solid var(--rule); }
+  .browser .bar i { width: 10px; height: 10px; border-radius: 50%; background: #cfc6b5; display: block; }
+  .browser .bar span { margin-left: 12px; font: 12px ui-monospace, Menlo, monospace; color: var(--soft); }
+  .browser img, .phone img { display: block; width: 100%; }
+  .phone { position: absolute; padding: 10px; background: var(--ink); border-radius: 34px; box-shadow: 0 30px 70px rgba(31,26,23,.28); }
+  .phone .scr { overflow: hidden; border-radius: 24px; background: #fff; }
+  .eyebrow { font: 600 14px -apple-system, Helvetica, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--ox); }
+  .chip { display: inline-flex; align-items: center; padding: 7px 14px; background: #fff; border: 1px solid var(--rule); border-radius: 999px; font-size: 15px; }
+  h1 { font-weight: 600; letter-spacing: -.015em; }
+</style>
+</head>
+<body>
+<script>
+const q = new URLSearchParams(location.search)
+const mode = q.get("mode") || "cover"
+const S = (n) => `../screenshots/${n}.png`
+const mark = (s = 44) => `<div style="display:flex;align-items:center;gap:12px">
+  <svg width="${s}" height="${s}" viewBox="0 0 32 32"><path d="M4 9c4-1.6 8-1.2 12 1.2V25c-4-2.4-8-2.8-12-1.2z" fill="#8a2432"/><path d="M28 9c-4-1.6-8-1.2-12 1.2V25c4-2.4 8-2.8 12-1.2z" fill="#b55765"/><path d="M16 25v5M11 30h10" stroke="#1f1a17" stroke-width="2" stroke-linecap="round"/></svg>
+  <div class="serif" style="font-size:${Math.round(s * 0.66)}px;font-weight:600">Lectern</div></div>`
+const browser = (img, style, h, url = "lectern-document-assistant.vercel.app") => `<div class="browser" style="${style}"><div class="bar"><i></i><i></i><i></i><span>${url}</span></div><div style="height:${h}px;overflow:hidden"><img src="${S(img)}"></div></div>`
+const phone = (img, style, h) => `<div class="phone" style="${style}"><div class="scr"><div style="height:${h}px;overflow:hidden"><img src="${S(img)}"></div></div></div>`
+const head = (code, title, sub) => `
+  <div style="position:absolute;left:88px;top:64px;right:88px">
+    <div style="display:flex;justify-content:space-between;align-items:center">${mark(38)}<p style="font:14px ui-monospace,Menlo,monospace;color:var(--soft)">${code} · booleanworks.com</p></div>
+    <h1 class="serif" style="font-size:54px;line-height:1.1;margin-top:38px;max-width:1320px">${title}</h1>
+    <p style="font-size:21px;line-height:1.5;margin-top:16px;color:var(--soft);max-width:1240px">${sub}</p>
+  </div>`
+let html = ""
+if (mode === "cover") {
+  html = `
+  <div style="position:absolute;left:84px;top:96px;width:520px">
+    ${mark(52)}
+    <p class="eyebrow" style="margin-top:56px">Ask your documents</p>
+    <h1 class="serif" style="font-size:54px;line-height:1.08;margin-top:18px">Answers from your own documents, with the page they came from.</h1>
+    <p style="font-size:20px;line-height:1.5;margin-top:26px;color:var(--soft)">Upload PDFs, ask in plain English. Every answer cites its page, and it says so when the documents don't cover it.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:30px"><span class="chip">Python · FastAPI</span><span class="chip">Page-level citations</span><span class="chip">Says “not in these documents”</span></div>
+  </div>
+  ${browser("desktop-ask-answer", "left:672px;top:96px;width:848px", 520)}
+  ${browser("desktop-library-passages", "left:752px;top:664px;width:768px", 430)}
+  ${phone("mobile-ask", "left:600px;top:556px;width:236px", 470)}`
+} else if (mode === "fiverr" || mode === "og") {
+  const og = mode === "og"
+  html = `
+  <div style="position:absolute;left:56px;top:${og ? 64 : 84}px;width:${og ? 430 : 470}px">
+    ${mark(og ? 36 : 42)}
+    <p class="eyebrow" style="margin-top:${og ? 34 : 46}px;font-size:13px">Ask your documents</p>
+    <h1 class="serif" style="font-size:${og ? 40 : 46}px;line-height:1.1;margin-top:14px">Answers with the page they came from.</h1>
+    <p style="font-size:${og ? 17 : 19}px;line-height:1.5;margin-top:18px;color:var(--soft)">Upload PDFs, ask in plain English, check every answer.</p>
+  </div>
+  ${browser("desktop-ask-answer", `left:${og ? 516 : 572}px;top:${og ? 64 : 84}px;width:${og ? 640 : 680}px`, og ? 404 : 450)}
+  ${phone("mobile-ask", `left:${og ? 968 : 1040}px;top:${og ? 250 : 300}px;width:${og ? 188 : 204}px`, og ? 330 : 400)}`
+} else if (mode === "dribbble") {
+  html = `
+  ${browser("desktop-ask-drawer", "left:66px;top:84px;width:960px", 600)}
+  ${browser("desktop-insights", "left:170px;top:664px;width:880px", 470)}
+  ${phone("mobile-ask", "left:1110px;top:84px;width:400px", 780)}
+  <div style="position:absolute;left:1112px;top:980px">${mark(52)}</div>`
+} else if (mode === "frame") {
+  html = `${head(q.get("code"), q.get("title"), q.get("sub"))}
+  ${browser(q.get("shot"), "left:92px;top:356px;width:1416px", 790)}`
+} else if (mode === "phones") {
+  const shots = q.get("shots").split(",")
+  html = `${head(q.get("code"), q.get("title"), q.get("sub"))}
+  ${shots.map((s, i) => phone(s, `left:${150 + i * 462}px;top:${i === 1 ? 340 : 380}px;width:378px`, 760)).join("")}`
+}
+document.body.innerHTML = html
+</script>
+</body>
+</html>

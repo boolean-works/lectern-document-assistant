@@ -1,0 +1,7 @@
+tests
+samples/src
+samples/render.mjs
+.venv
+.pytest_cache
+.ruff_cache
+__pycache__

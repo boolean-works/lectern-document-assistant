@@ -1,0 +1,29 @@
+/* Tailwind for layout only: no preflight, so it doesn't fight Fluent's own reset. */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+@theme {
+  --color-paper: #f8f5ee;
+  --color-paper-deep: #efe9dc;
+  --color-ink: #1f1a17;
+  --color-ink-soft: #5b524b;
+  --color-ox: #8a2432;
+  --color-ox-soft: #f4e4e6;
+  --color-rule: #ddd4c4;
+  --font-reading: var(--font-literata), Georgia, "Times New Roman", serif;
+}
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; }
+  html, body { margin: 0; overflow-x: clip; }
+  body { background: var(--color-paper); color: var(--color-ink); }
+  *, *::before, *::after { box-sizing: border-box; }
+  h1, h2, h3 { font-family: var(--font-reading); font-weight: 600; letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+  p { margin: 0; text-wrap: pretty; }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--color-ox); outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+}
